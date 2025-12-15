@@ -9,7 +9,13 @@ readme = "README.md"
 license-files = ["LICENSE.md"]
 
 requires-python = ">=3.12, ~=3.14"
-dependencies = []
+dependencies = [
+    "auto-name-enum>=3.0.0",
+    "passlib>=1.7.4",
+    "py-buzz>=7.3.0",
+    "pydantic>=2.12.2",
+    "snick>=2.2.0",
+]
 
 
 [project.urls]
